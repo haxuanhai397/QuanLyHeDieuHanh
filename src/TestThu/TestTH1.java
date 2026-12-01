@@ -3,8 +3,8 @@ package TestThu;
 import java.util.ArrayList;
 import java.util.List;
 import HeDieuHanh.HeDieuHanh;
-import HeDieuHanh.HeDieuHanhDesktop;
-import HeDieuHanh.HeDieuHanhMobile;
+import HeDieuHanh.HeDieuHanhMaNguonMo;
+import HeDieuHanh.HeDieuHanhThuongMai;
 
 public class TestTH1 {
     public static void main(String[] args) throws Exception {
@@ -12,24 +12,24 @@ public class TestTH1 {
         
         List<HeDieuHanh> danhSachHDH = new ArrayList<>();
 
-        danhSachHDH.add(new HeDieuHanhDesktop(
-                "HDH01", "Windows 11 Pro", "24H2", "x86_64",
-                "Microsoft", "Fluent Design", "Thương mại"
+        danhSachHDH.add(new HeDieuHanhMaNguonMo(
+                "HDH01", "Ubuntu Desktop", "24.04 LTS", "x86_64", "Canonical",
+                "Cộng đồng & Doanh nghiệp tài trợ", "Git"
         ));
 
-        danhSachHDH.add(new HeDieuHanhDesktop(
-                "HDH02", "Ubuntu Linux", "24.04 LTS", "x86_64",
-                "Canonical", "GNOME", "Mã nguồn mở"
+        danhSachHDH.add(new HeDieuHanhMaNguonMo(
+                "HDH02", "Fedora Workstation", "41", "x86_64", "Red Hat / Cộng đồng",
+                "Cộng đồng mở", "Git"
         ));
 
-        danhSachHDH.add(new HeDieuHanhMobile(
-                "Google Play Store", true, "HDH03",
-                "Android", "15", "ARM64","Google"
+        danhSachHDH.add(new HeDieuHanhThuongMai(
+                "HDH03", "Windows 11 Pro", "24H2", "x86_64", "Microsoft",
+                3490000.0, 10
         ));
 
-        danhSachHDH.add(new HeDieuHanhMobile(
-                "App Store", true, "HDH04",
-                "iOS", "18", "ARM64","Apple"
+        danhSachHDH.add(new HeDieuHanhThuongMai(
+                "HDH04", "macOS Sequoia", "15", "ARM64", "Apple",
+                0.0, 5
         ));
 
         System.out.println("=== DANH SÁCH HỆ ĐIỀU HÀNH (TH1) ===");
