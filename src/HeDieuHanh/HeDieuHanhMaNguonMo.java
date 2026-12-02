@@ -1,6 +1,6 @@
 package HeDieuHanh;
 
-public class HeDieuHanhMaNguonMo extends HeDieuHanh {
+public class HeDieuHanhMaNguonMo extends HeDieuHanh implements IAction {
     private String moHinhPT;
     private String heThongQuanLyPhienBan;
 
@@ -33,9 +33,34 @@ public class HeDieuHanhMaNguonMo extends HeDieuHanh {
     public String getLoaiHeDieuHanh() {
         return "Hệ điều hành mã nguồn mở";
     }
+    
+    @Override
+    public boolean kiemTraTuongThichKienTruc(String kienTrucYeuCau) throws IllegalArgumentException {
+        if (kienTrucYeuCau == null || kienTrucYeuCau.trim().isEmpty()) {
+            throw new IllegalArgumentException("Kiến trúc yêu cầu không được để trống!");
+        }
+        if (this.kienTruc == null) {
+            return false;
+        }
+        return this.kienTruc.equalsIgnoreCase(kienTrucYeuCau.trim());
+    }
+    
     @Override
     public String hienThiThongTin() {
         return String.format("[%s] %s | Mô hình PT: %s | Quản lý phiên bản: %s",
                 getLoaiHeDieuHanh(), super.hienThiThongTin(), moHinhPT, heThongQuanLyPhienBan);
+    }
+    
+    @Override
+    public boolean kiemTraCapNhat() {
+        return true;
+    }
+
+    @Override
+    public double tinhChiPhiSuDung(int soNam) throws IllegalArgumentException {
+        if (soNam <= 0) {
+            throw new IllegalArgumentException("Số năm sử dụng phải lớn hơn 0!");
+        }
+        return 0.0;
     }
 }

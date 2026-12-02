@@ -1,6 +1,6 @@
 package HeDieuHanh;
 
-public class HeDieuHanh {
+public abstract class HeDieuHanh {
     protected String maHDH;
     protected String tenHDH;
     protected String phienBan;
@@ -58,10 +58,10 @@ public class HeDieuHanh {
         this.nhaPhatTrien = nhaPhatTrien;
     }
     
-    public String getLoaiHeDieuHanh() {
-        return "Hệ điều hành chung";
-    }
-
+    public abstract String getLoaiHeDieuHanh();
+    
+    public abstract boolean kiemTraTuongThichKienTruc(String kienTrucYeuCau) throws IllegalArgumentException;
+    
     public String hienThiThongTin() {
         return String.format("Mã: %s | Tên: %s (%s) | Kiến trúc: %s | Hãng: %s",
                 maHDH, tenHDH, phienBan, kienTruc, nhaPhatTrien);
