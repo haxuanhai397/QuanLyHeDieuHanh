@@ -67,6 +67,11 @@ public class HeDieuHanhThuongMai extends HeDieuHanh implements IAction {
         if (soNam <= 0) {
             throw new IllegalArgumentException("Số năm sử dụng phải lớn hơn 0!");
         }
+        if (thoiHanBanQuyen > 0 && soNam > thoiHanBanQuyen) {
+            throw new IllegalArgumentException(
+                    "Số năm sử dụng (" + soNam + ") vượt quá thời hạn bản quyền (" + thoiHanBanQuyen + " năm)!"
+            );
+        }
         return giaBan * soNam;
     }
 }

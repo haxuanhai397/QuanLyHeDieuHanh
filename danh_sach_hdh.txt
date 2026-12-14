@@ -1,0 +1,2 @@
+MNM|HDH01|Ubuntu Desktop|24.04 LTS|x86_64|Canonical|Cộng đồng & Doanh nghiệp tài trợ|Git
+TM|HDH03|Windows 11 Pro|24H2|x86_64|Microsoft|3490000.0|10

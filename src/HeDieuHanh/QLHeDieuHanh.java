@@ -1,4 +1,4 @@
-package TestThu;
+package HeDieuHanh;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -7,7 +7,7 @@ import HeDieuHanh.HeDieuHanhMaNguonMo;
 import HeDieuHanh.HeDieuHanhThuongMai;
 import HeDieuHanh.IAction;
 
-public class Test {
+public class QLHeDieuHanh {
     public static void main(String[] args) throws Exception {
         System.setOut(new java.io.PrintStream(System.out, true, "UTF-8"));
         

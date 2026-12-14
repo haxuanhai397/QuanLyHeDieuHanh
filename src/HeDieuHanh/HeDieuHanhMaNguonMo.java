@@ -21,12 +21,18 @@ public class HeDieuHanhMaNguonMo extends HeDieuHanh implements IAction {
         return heThongQuanLyPhienBan;
     }
 
-    public void setMoHinhPT(String moHinhPT) {
-        this.moHinhPT = moHinhPT;
+    public void setMoHinhPT(String moHinhPT) throws IllegalArgumentException {
+        if (moHinhPT == null || moHinhPT.trim().isEmpty()) {
+            throw new IllegalArgumentException("Mô hình phát triển không được để trống!");
+        }
+        this.moHinhPT = moHinhPT.trim();
     }
 
-    public void setHeThongQuanLyPhienBan(String heThongQuanLyPhienBan) {
-        this.heThongQuanLyPhienBan = heThongQuanLyPhienBan;
+    public void setHeThongQuanLyPhienBan(String heThongQuanLyPhienBan) throws IllegalArgumentException {
+        if (heThongQuanLyPhienBan == null || heThongQuanLyPhienBan.trim().isEmpty()) {
+            throw new IllegalArgumentException("Hệ thống quản lý phiên bản không được để trống!");
+        }
+        this.heThongQuanLyPhienBan = heThongQuanLyPhienBan.trim();
     }
     
     @Override
@@ -58,7 +64,7 @@ public class HeDieuHanhMaNguonMo extends HeDieuHanh implements IAction {
 
     @Override
     public double tinhChiPhiSuDung(int soNam) throws IllegalArgumentException {
-        if (soNam <= 0) {
+        if (soNam <= 0 || soNam > 50) {
             throw new IllegalArgumentException("Số năm sử dụng phải lớn hơn 0!");
         }
         return 0.0;
